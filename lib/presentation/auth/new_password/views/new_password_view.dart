@@ -18,7 +18,7 @@ class NewPasswordView extends GetView<NewPasswordController> {
         builder: (context) {
           return Scaffold(
             appBar: AppBarCustom(
-              title: 'Beaverise',
+              title: 'Spendly',
               centerTitle: true,
               isLogo: true,
               onLeadingPressed: () {

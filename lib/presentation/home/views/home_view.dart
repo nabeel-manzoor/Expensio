@@ -91,7 +91,7 @@ class HomeView extends StatelessWidget {
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            MyText(title: 'Finance Tracker', size: 20, weight: FontWeight.w700, clr: AppColors.black),
+            MyText(title: 'Spendly', size: 20, weight: FontWeight.w700, clr: AppColors.black),
             MyText(
               title: DateFormat('MMMM yyyy').format(now),
               size: 12,

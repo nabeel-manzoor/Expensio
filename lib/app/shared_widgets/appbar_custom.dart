@@ -58,7 +58,7 @@ class AppBarCustom extends StatelessWidget implements PreferredSizeWidget {
                     ),
                     2.w.width,
                     MyText(
-                      title: "Beaverise",
+                      title: "Spendly",
                       weight: FontWeight.w700,
                       size: 22.sp,
                       clr: AppColors.black,

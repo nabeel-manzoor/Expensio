@@ -18,7 +18,7 @@ class SignupView extends GetView<SignupController> {
         builder: (controller) {
           return Scaffold(
             appBar: AppBarCustom(
-              title: 'Beaverise',
+              title: 'Spendly',
               centerTitle: false,
               isLogo: true,
               onLeadingPressed: () {

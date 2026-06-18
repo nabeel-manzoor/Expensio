@@ -20,7 +20,7 @@ void main() async {
   Get.put(CheckConnectivity());
   runApp(Sizer(builder: (context, orientation, screenType) {
     return GetMaterialApp(
-      title: "Beaverise",
+      title: "Spendly",
       debugShowCheckedModeBanner: false,
       initialRoute: AppPages.INITIAL,
       getPages: AppPages.routes,

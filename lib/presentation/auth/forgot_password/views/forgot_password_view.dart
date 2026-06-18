@@ -20,7 +20,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordController> {
         builder: (controller) {
           return Scaffold(
             appBar: AppBarCustom(
-              title: 'Beaverise',
+              title: 'Spendly',
               centerTitle: true,
               isLogo: true,
               onLeadingPressed: () {

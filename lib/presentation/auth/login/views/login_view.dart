@@ -20,7 +20,7 @@ class LoginView extends GetView<LoginController> {
         builder: (controller) {
           return Scaffold(
             appBar: AppBarCustom(
-              title: 'Beaverise',
+              title: 'Spendly',
               centerTitle: true,
               isLogo: true,
               onLeadingPressed: () {
